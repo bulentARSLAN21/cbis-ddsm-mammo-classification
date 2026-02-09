@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Data (RAW dataset - do not commit)
+data/raw/
+data/raw/**
+
+# Zip files
+*.zip
+
+# Outputs / artifacts
+runs/best_resnet18_cpu.pt
+runs/plots/test_predictions.csv
+runs/gradcam/
+
+# OS
+.DS_Store
+Thumbs.db
